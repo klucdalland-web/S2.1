@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil Personnel</title>
+    <link rel="stylesheet" href="semanstyle.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Luc Nkodia</h1>
+            <p class="subtitle">Développeur Full Stack en formation</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+
+            <article>
+                <h3>Qui suis-je ?</h3>
+
+                <p>
+                    Je suis Luc Nkodi, passionné par le développement informatique
+                    et les nouvelles technologies. Actuellement en formation Full Stack,
+                    je développe des applications web et mobiles tout en renforçant mes
+                    compétences en programmation et en conception logicielle.
+                </p>
+
+                <p>
+                    J'aime apprendre de nouvelles technologies et relever des défis
+                    techniques afin de construire des solutions utiles et performantes.
+                </p>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>Mes compétences</h2>
+
+            <article>
+                <h3>Technologies maîtrisées</h3>
+
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                   
+                </ul>
+            </article>
+        </section>
+
+        <section id="projets">
+            <h2>Mes projets</h2>
+
+            <article>
+                <h3>Application de vente de gaz</h3>
+
+                <p>
+                    Développement d'une plateforme permettant aux clients de commander
+                    des bouteilles de gaz en ligne, de suivre leurs commandes et de
+                    gérer leurs livraisons de manière simple et efficace.
+                </p>
+            </article>
+
+        </section>
+
+        <aside>
+            <h2>Objectif professionnel</h2>
+
+            <p>
+                Mon objectif est de devenir un développeur Full Stack capable de concevoir,
+                développer et maintenir des applications modernes, sécurisées,
+                performantes et accessibles à tous.
+            </p>
+        </aside>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+
+                    <p>
+                        <label for="nom">Nom :</label>
+                        <input
+                            type="text"
+                            id="nom"
+                            name="nom"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email">Email :</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                        >
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Votre message</legend>
+
+                    <p>
+                        <label for="sujet">Sujet :</label>
+
+                        <select id="sujet" name="sujet">
+                            <option value="collaboration">Collaboration</option>
+                            <option value="question">Question</option>
+                            <option value="projet">Projet</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message :</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            required
+                        ></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Envoyer</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Luc Nkodi | Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
